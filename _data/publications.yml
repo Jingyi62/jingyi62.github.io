@@ -1,34 +1,9 @@
 main:
-  - title: "JailbreakEval: An Integrated Toolkit for Evaluating Jailbreak Attempts Against Large Language Models"
-    authors: Delong Ran, Jinyuan Liu, Yichen Gong, <strong>Jingyi Zheng</strong>, Xinlei He, Tianshuo Cong, Anyu Wang
-    conference_short: NDSS 2025
-    conference: Network and Distributed System Security Symposium, Best Technical Poster, 2025.
-    pdf: https://arxiv.org/pdf/2406.09321
-    code: https://github.com/ThuCCSLab/JailbreakEval
-
-  - title: "A Two-Layer Blockchain Sharding Protocol Leveraging Safety and Liveness for Enhanced Performance"
-    authors: Yibin Xu, <strong>Jingyi Zheng</strong>, Boris Düdder, Tijs Slaats, Yongluan Zhou
-    conference_short: NDSS 2024
-    conference: Network and Distributed System Security Symposium, 2024.
-    pdf: https://arxiv.org/abs/2310.11373
-
-  - title: "Thought Manipulation: External Thought Can Be Efficient for Large Reasoning Models"
-    authors: Yule Liu, <strong>Jingyi Zheng</strong>, Zhen Sun, Zifan Peng, Wenhan Dong, Zeyang Sha, Shiwen Cui, Weiqiang Wang, Xinlei He
-    conference_short: arXiv 2025
-    conference: arXiv preprint, 2025.
-    pdf: https://arxiv.org/abs/2504.13626
-
-  - title: "The Rising Threat to Emerging AI-Powered Search Engines"
-    authors: Zeren Luo, Zifan Peng, Yule Liu, Zhen Sun, Mingchen Li, <strong>Jingyi Zheng</strong>, Xinlei He
-    conference_short: USENIX Security 2025
-    conference: USENIX Security Symposium, 2025.
-    pdf: https://arxiv.org/abs/2502.04951
-
-  - title: "CL-Attack: Textual Backdoor Attacks via Cross-Lingual Triggers"
-    authors: <strong>Jingyi Zheng</strong>*, Tianyi Hu*, Tianshuo Cong, Xinlei He
-    conference_short: AAAI 2025
-    conference: Annual AAAI Conference on Artificial Intelligence, 2025.
-    pdf: https://ojs.aaai.org/index.php/AAAI/article/view/34842
+  - title: "Culinary Crossroads: A RAG Framework for Enhancing Diversity in Cross-Cultural Recipe Adaptation"
+    authors: Tianyi Hu, Andrea Morales-Garzón, <strong>Jingyi Zheng</strong>, Maria Maistro, Daniel Hershcovich
+    conference_short: ACL 2026 Main
+    conference: Annual Meeting of the Association for Computational Linguistics, Main Conference, Oral, 2026.
+    pdf: https://arxiv.org/abs/2507.21934
 
   - title: "JALMBench: Benchmarking Jailbreak Vulnerabilities in Audio Language Models"
     authors: Zifan Peng, Yule Liu, Zhen Sun, Mingchen Li, Zeren Luo, <strong>Jingyi Zheng</strong>, Wenhan Dong, Xinlei He, Xuechao Wang, Yingjie Xue, Shengmin Xu, Xinyi Huang
@@ -36,11 +11,20 @@ main:
     conference: International Conference on Learning Representations, 2026.
     pdf: https://openreview.net/forum?id=DJkQ236C8B
 
-  - title: "Humanizing LLMs: A Survey of Psychological Measurements with Tools, Datasets, and Human-Agent Applications"
-    authors: Wenhan Dong, Yuemeng Zhao, Zhen Sun, Yule Liu, Zifan Peng, <strong>Jingyi Zheng</strong>, Zongmin Zhang, Zhang Zhang, Jun Wu, Xinlei He, Xinyi Huang
-    conference_short: arXiv 2025
-    conference: arXiv preprint, 2025.
-    pdf: https://arxiv.org/abs/2505.00049
+  - title: "CHASM: Unveiling Covert Advertisements on Chinese Social Media"
+    authors: <strong>Jingyi Zheng</strong>*, Tianyi Hu*, Yule Liu, Zhen Sun, Zongmin Zhang, Zifan Peng, Wenhan Dong, Xinlei He
+    conference_short: NeurIPS 2025
+    conference: Conference on Neural Information Processing Systems, Datasets and Benchmarks Track, 2025.
+    pdf: https://openreview.net/pdf/120b2cc754f0650ee105b90b2e63deabb96cd520.pdf
+    code: https://github.com/Jingyi62/CHASM
+    page: https://huggingface.co/datasets/Jingyi77/CHASM-Covert_Advertisement_on_RedNote
+    page_label: Dataset
+
+  - title: "The Rising Threat to Emerging AI-Powered Search Engines"
+    authors: Zeren Luo, Zifan Peng, Yule Liu, Zhen Sun, Mingchen Li, <strong>Jingyi Zheng</strong>, Xinlei He
+    conference_short: USENIX Security 2025
+    conference: USENIX Security Symposium, 2025.
+    pdf: https://arxiv.org/abs/2502.04951
 
   - title: "On the Generalization and Adaptation Ability of Machine-Generated Text Detectors in Academic Writing"
     authors: Yule Liu, Zhiyuan Zhong, Yifan Liao, Zhen Sun, <strong>Jingyi Zheng</strong>, Jiaheng Wei, Qingyuan Gong, Fenghua Tong, Yang Chen, Yang Zhang, Xinlei He
@@ -55,23 +39,24 @@ main:
     conference: ACM SIGKDD Conference on Knowledge Discovery and Data Mining, 2025.
     pdf: https://arxiv.org/abs/2503.08708
 
-  - title: "AdSpectorX: A Multimodal Expert Spector for Covert Advertising Detection on Chinese Social Media"
-    authors: Zongmin Zhang, Yuhang Han, Zhen Sun, Yule Liu, <strong>Jingyi Zheng</strong>, Zhen Sun
-    conference_short: SocialMeta 2024
-    conference: International Workshop on Social and Metaverse Computing, Sensing and Networking, Best Paper Award, 2024.
-    pdf: https://doi.org/10.1145/3698387.3700001
+  - title: "CL-Attack: Textual Backdoor Attacks via Cross-Lingual Triggers"
+    authors: <strong>Jingyi Zheng</strong>*, Tianyi Hu*, Tianshuo Cong, Xinlei He
+    conference_short: AAAI 2025
+    conference: Annual AAAI Conference on Artificial Intelligence, 2025.
+    pdf: https://ojs.aaai.org/index.php/AAAI/article/view/34842
 
-  - title: "GasAgent: A Multi-Agent Framework for Automated Gas Optimization in Smart Contracts"
-    authors: <strong>Jingyi Zheng</strong>, Zifan Peng, Yule Liu, Junfeng Wang, Yifan Liao, Wenhan Dong, Xinlei He
-    conference_short: arXiv 2025
-    conference: arXiv preprint, 2025.
-    pdf: https://arxiv.org/abs/2507.15761
+  - title: "JailbreakEval: An Integrated Toolkit for Evaluating Jailbreak Attempts Against Large Language Models"
+    authors: Delong Ran, Jinyuan Liu, Yichen Gong, <strong>Jingyi Zheng</strong>, Xinlei He, Tianshuo Cong, Anyu Wang
+    conference_short: NDSS 2025
+    conference: Network and Distributed System Security Symposium, Best Technical Poster, 2025.
+    pdf: https://arxiv.org/pdf/2406.09321
+    code: https://github.com/ThuCCSLab/JailbreakEval
 
-  - title: "Culinary Crossroads: A RAG Framework for Enhancing Diversity in Cross-Cultural Recipe Adaptation"
-    authors: Tianyi Hu, Andrea Morales-Garzón, <strong>Jingyi Zheng</strong>, Maria Maistro, Daniel Hershcovich
-    conference_short: ACL 2026 Main
-    conference: Annual Meeting of the Association for Computational Linguistics, Main Conference, Oral, 2026.
-    pdf: https://arxiv.org/abs/2507.21934
+  - title: "A Two-Layer Blockchain Sharding Protocol Leveraging Safety and Liveness for Enhanced Performance"
+    authors: Yibin Xu, <strong>Jingyi Zheng</strong>, Boris Düdder, Tijs Slaats, Yongluan Zhou
+    conference_short: NDSS 2024
+    conference: Network and Distributed System Security Symposium, 2024.
+    pdf: https://arxiv.org/abs/2310.11373
 
   - title: "Evaluation Hallucination in Multi-Round Incomplete Information Lateral-Driven Reasoning Tasks"
     authors: Wenhan Dong, Tianyi Hu, <strong>Jingyi Zheng</strong>, Zhen Sun, Yuemeng Zhao, Yule Liu, Xinlei He, Xinyi Huang
@@ -79,20 +64,11 @@ main:
     conference: IJCAI Workshop on User-Aligned Assessment of Adaptive AI Systems, 2025.
     pdf: https://arxiv.org/abs/2505.23843
 
-  - title: "GRPO Privacy Is at Risk: A Membership Inference Attack Against Reinforcement Learning With Verifiable Rewards"
-    authors: Yule Liu, Heyi Zhang, <strong>Jingyi Zheng</strong>, Zhen Sun, Zifan Peng, Tianshuo Cong, Yibo Yang, Xinlei He, Zhuo Ma
-    conference_short: arXiv 2025
-    conference: arXiv preprint, 2025.
-    pdf: https://arxiv.org/abs/2511.14045
-
-  - title: "CHASM: Unveiling Covert Advertisements on Chinese Social Media"
-    authors: <strong>Jingyi Zheng</strong>*, Tianyi Hu*, Yule Liu, Zhen Sun, Zongmin Zhang, Zifan Peng, Wenhan Dong, Xinlei He
-    conference_short: NeurIPS 2025
-    conference: Conference on Neural Information Processing Systems, Datasets and Benchmarks Track, 2025.
-    pdf: https://openreview.net/pdf/120b2cc754f0650ee105b90b2e63deabb96cd520.pdf
-    code: https://github.com/Jingyi62/CHASM
-    page: https://huggingface.co/datasets/Jingyi77/CHASM-Covert_Advertisement_on_RedNote
-    page_label: Dataset
+  - title: "AdSpectorX: A Multimodal Expert Spector for Covert Advertising Detection on Chinese Social Media"
+    authors: Zongmin Zhang, Yuhang Han, Zhen Sun, Yule Liu, <strong>Jingyi Zheng</strong>, Zhen Sun
+    conference_short: SocialMeta 2024
+    conference: International Workshop on Social and Metaverse Computing, Sensing and Networking, Best Paper Award, 2024.
+    pdf: https://doi.org/10.1145/3698387.3700001
 
   - title: "Revealing the Difficulty in Jailbreak Defense on Language Models for Metaverse"
     authors: Zuting Kang, Yule Liu, <strong>Jingyi Zheng</strong>, Zhen Sun
@@ -105,6 +81,30 @@ main:
     conference_short: arXiv 2026
     conference: arXiv preprint, 2026.
     pdf: https://arxiv.org/abs/2605.09606
+
+  - title: "Thought Manipulation: External Thought Can Be Efficient for Large Reasoning Models"
+    authors: Yule Liu, <strong>Jingyi Zheng</strong>, Zhen Sun, Zifan Peng, Wenhan Dong, Zeyang Sha, Shiwen Cui, Weiqiang Wang, Xinlei He
+    conference_short: arXiv 2025
+    conference: arXiv preprint, 2025.
+    pdf: https://arxiv.org/abs/2504.13626
+
+  - title: "Humanizing LLMs: A Survey of Psychological Measurements with Tools, Datasets, and Human-Agent Applications"
+    authors: Wenhan Dong, Yuemeng Zhao, Zhen Sun, Yule Liu, Zifan Peng, <strong>Jingyi Zheng</strong>, Zongmin Zhang, Zhang Zhang, Jun Wu, Xinlei He, Xinyi Huang
+    conference_short: arXiv 2025
+    conference: arXiv preprint, 2025.
+    pdf: https://arxiv.org/abs/2505.00049
+
+  - title: "GasAgent: A Multi-Agent Framework for Automated Gas Optimization in Smart Contracts"
+    authors: <strong>Jingyi Zheng</strong>, Zifan Peng, Yule Liu, Junfeng Wang, Yifan Liao, Wenhan Dong, Xinlei He
+    conference_short: arXiv 2025
+    conference: arXiv preprint, 2025.
+    pdf: https://arxiv.org/abs/2507.15761
+
+  - title: "GRPO Privacy Is at Risk: A Membership Inference Attack Against Reinforcement Learning With Verifiable Rewards"
+    authors: Yule Liu, Heyi Zhang, <strong>Jingyi Zheng</strong>, Zhen Sun, Zifan Peng, Tianshuo Cong, Yibo Yang, Xinlei He, Zhuo Ma
+    conference_short: arXiv 2025
+    conference: arXiv preprint, 2025.
+    pdf: https://arxiv.org/abs/2511.14045
 
   - title: "MATEX: A Multi-Agent Framework for Explaining Ethereum Transactions"
     authors: Zifan Peng, <strong>Jingyi Zheng</strong>, Yule Liu, Hanze Jia, Qiming Ye, Jingyu Liu, Xufeng Yang, Mingchen Li, Qingyuan Gong, Xuechao Wang, Xinlei He
