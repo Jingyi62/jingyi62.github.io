@@ -48,3 +48,67 @@
 
 </ol>
 </div>
+
+<nav class="pub-pager" id="pub-pager" aria-label="Publication pages" hidden></nav>
+
+<style>
+@media screen { .publications ol.bibliography li.pub-off { display: none; } }
+.pub-pager { display: flex; justify-content: center; flex-wrap: wrap; gap: 0.4rem; margin: 1.2rem 0 0.5rem; }
+.pub-pager[hidden] { display: none; }
+.pub-pager button { min-width: 2.2rem; height: 2.2rem; padding: 0 0.7rem; font: inherit; font-size: 0.9rem; color: var(--global-theme-color); background: transparent; border: 1px solid rgba(4, 51, 97, 0.2); border-radius: 8px; cursor: pointer; }
+.pub-pager button:hover:not(:disabled) { background: rgba(4, 51, 97, 0.08); }
+.pub-pager button[aria-current] { color: #ffffff; background: #043361; border-color: #043361; }
+.pub-pager button:disabled { opacity: 0.4; cursor: default; }
+@media (prefers-color-scheme: dark) {
+  .pub-pager button { border-color: rgba(62, 183, 240, 0.3); }
+  .pub-pager button:hover:not(:disabled) { background: rgba(62, 183, 240, 0.14); }
+}
+@media print { .pub-pager { display: none; } }
+</style>
+
+<script>
+(function () {
+  var PER_PAGE = 8; // publications shown on each page
+  var list = document.querySelector('.publications ol.bibliography');
+  var pager = document.getElementById('pub-pager');
+  var items = Array.prototype.slice.call(list.children);
+  var pages = Math.ceil(items.length / PER_PAGE);
+  if (pages < 2) return;
+  var buttons = [];
+  function add(label, name, onClick) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = label;
+    b.setAttribute('aria-label', name);
+    b.addEventListener('click', onClick);
+    pager.appendChild(b);
+    return b;
+  }
+  var current = 1;
+  function show(page) {
+    current = page;
+    var start = (page - 1) * PER_PAGE;
+    items.forEach(function (li, i) {
+      li.classList.toggle('pub-off', i < start || i >= start + PER_PAGE);
+    });
+    list.style.counterReset = 'publication ' + start; // keep numbering continuous
+    buttons.forEach(function (b, i) {
+      if (i + 1 === page) b.setAttribute('aria-current', 'page');
+      else b.removeAttribute('aria-current');
+    });
+    prev.disabled = page === 1;
+    next.disabled = page === pages;
+  }
+  function go(page) {
+    show(page);
+    document.getElementById('publications').scrollIntoView();
+  }
+  var prev = add('‹', 'Previous page', function () { go(current - 1); });
+  for (var p = 1; p <= pages; p++) {
+    (function (n) { buttons.push(add(String(n), 'Page ' + n, function () { go(n); })); })(p);
+  }
+  var next = add('›', 'Next page', function () { go(current + 1); });
+  pager.hidden = false;
+  show(1);
+})();
+</script>
