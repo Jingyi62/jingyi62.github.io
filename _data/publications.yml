@@ -1,4 +1,34 @@
 main:
+  - title: "What Your Posts Reveal: A Benchmark and Agentic Framework for User-Level Privacy Leakage on Social Media"
+    authors: Zifan Peng, Yini Huang, Aiwen Lu, Qiming Ye, Peixian Zhang, <strong>Jingyi Zheng</strong>, Yule Liu, Xuechao Wang, Xinlei He, Jiaheng Wei
+    conference_short: ICLR 2027
+    conference: International Conference on Learning Representations, 2027.
+    pdf: https://arxiv.org/abs/2606.06784
+
+  - title: "On the Generation and Mitigation of Harmful Geometry in Image-to-3D Models"
+    authors: Yule Liu, Yilong Yang, Jiale Teng, Hanze Jia, Zeren Luo, <strong>Jingyi Zheng</strong>, Zifan Peng, Ke Li, Yifan Liao, Zhen Sun, Jiaheng Wei, Yang Liu, Zhuo Ma, Xinlei He
+    conference_short: USENIX Security 2027
+    conference: USENIX Security Symposium, 2027.
+    pdf: https://arxiv.org/abs/2605.09606
+
+  - title: "Auditing Data Membership in Reinforcement Learning With Verifiable Rewards"
+    authors: Yule Liu, Heyi Zhang, <strong>Jingyi Zheng</strong>, Zhen Sun, Zifan Peng, Jiaheng Wei, Tianshuo Cong, Yilong Yang, Xinlei He
+    conference_short: NDSS 2027
+    conference: Network and Distributed System Security Symposium, 2027.
+    pdf: https://arxiv.org/abs/2511.14045
+
+  - title: "TransMeme: A Multi-Agent Framework for Cross-Cultural Meme Transcreation"
+    authors: <strong>Jingyi Zheng</strong>, Yule Liu, Zifan Peng, Tianyi Hu, Yuemeng Zhao, Xinhu Zheng, Xinlei He
+    conference_short: ACM MM 2026
+    conference: ACM International Conference on Multimedia, 2026.
+    pdf: https://arxiv.org/abs/2608.27127
+
+  - title: "TxSum: User-Centered Ethereum Transaction Understanding with Micro-Level Semantic Grounding"
+    authors: Zifan Peng, <strong>Jingyi Zheng</strong>, Yule Liu, Huaiyu Jia, Qiming Ye, Jingyu Liu, Xufeng Yang, Mingchen Li, Qingyuan Gong, Xuechao Wang, Xinlei He
+    conference_short: EMNLP 2026 Findings
+    conference: Findings of the Conference on Empirical Methods in Natural Language Processing, 2026.
+    pdf: https://arxiv.org/abs/2512.06933
+
   - title: "Culinary Crossroads: A RAG Framework for Enhancing Diversity in Cross-Cultural Recipe Adaptation"
     authors: Tianyi Hu, Andrea Morales-Garzón, <strong>Jingyi Zheng</strong>, Maria Maistro, Daniel Hershcovich
     conference_short: ACL 2026 Main
@@ -20,7 +50,7 @@ main:
     page: https://huggingface.co/datasets/Jingyi77/CHASM-Covert_Advertisement_on_RedNote
     page_label: Dataset
 
-  - title: "The Rising Threat to Emerging AI-Powered Search Engines"
+  - title: "Unsafe LLM-Based Search: Quantitative Analysis and Mitigation of Safety Risks in AI Web Search"
     authors: Zeren Luo, Zifan Peng, Yule Liu, Zhen Sun, Mingchen Li, <strong>Jingyi Zheng</strong>, Xinlei He
     conference_short: USENIX Security 2025
     conference: USENIX Security Symposium, 2025.
@@ -76,11 +106,11 @@ main:
     conference: International Workshop on Social and Metaverse Computing, Sensing and Networking, 2024.
     pdf: https://socialmeta2024.github.io/
 
-  - title: "On the Generation and Mitigation of Harmful Geometry in Image-to-3D Models"
-    authors: Yule Liu, Yilong Yang, Jiale Teng, Hanze Jia, Zeren Luo, <strong>Jingyi Zheng</strong>, Zifan Peng, Ke Li, Yifan Liao, Zhen Sun, Jiaheng Wei, Yang Liu, Zhuo Ma, Xinlei He
+  - title: "Beyond Copying: Lifelong Smart Contract Security Task Construction via Protocol Mutation"
+    authors: Zifan Peng, Peng Huang, <strong>Jingyi Zheng</strong>, Yingjie Xue, Xuechao Wang, Xinlei He, Xia Hu, Dongrui Liu
     conference_short: arXiv 2026
     conference: arXiv preprint, 2026.
-    pdf: https://arxiv.org/abs/2605.09606
+    pdf: https://arxiv.org/abs/2610.32453
 
   - title: "Thought Manipulation: External Thought Can Be Efficient for Large Reasoning Models"
     authors: Yule Liu, <strong>Jingyi Zheng</strong>, Zhen Sun, Zifan Peng, Wenhan Dong, Zeyang Sha, Shiwen Cui, Weiqiang Wang, Xinlei He
@@ -89,7 +119,7 @@ main:
     pdf: https://arxiv.org/abs/2504.13626
 
   - title: "Humanizing LLMs: A Survey of Psychological Measurements with Tools, Datasets, and Human-Agent Applications"
-    authors: Wenhan Dong, Yuemeng Zhao, Zhen Sun, Yule Liu, Zifan Peng, <strong>Jingyi Zheng</strong>, Zongmin Zhang, Zhang Zhang, Jun Wu, Xinlei He, Xinyi Huang
+    authors: Wenhan Dong, Yuemeng Zhao, Zhen Sun, Yule Liu, Zifan Peng, <strong>Jingyi Zheng</strong>, Zongmin Zhang, Ziyi Zhang, Jun Wu, Ruiming Wang, Shengmin Xu, Xinyi Huang, Xinlei He
     conference_short: arXiv 2025
     conference: arXiv preprint, 2025.
     pdf: https://arxiv.org/abs/2505.00049
@@ -99,18 +129,6 @@ main:
     conference_short: arXiv 2025
     conference: arXiv preprint, 2025.
     pdf: https://arxiv.org/abs/2507.15761
-
-  - title: "GRPO Privacy Is at Risk: A Membership Inference Attack Against Reinforcement Learning With Verifiable Rewards"
-    authors: Yule Liu, Heyi Zhang, <strong>Jingyi Zheng</strong>, Zhen Sun, Zifan Peng, Tianshuo Cong, Yibo Yang, Xinlei He, Zhuo Ma
-    conference_short: arXiv 2025
-    conference: arXiv preprint, 2025.
-    pdf: https://arxiv.org/abs/2511.14045
-
-  - title: "MATEX: A Multi-Agent Framework for Explaining Ethereum Transactions"
-    authors: Zifan Peng, <strong>Jingyi Zheng</strong>, Yule Liu, Hanze Jia, Qiming Ye, Jingyu Liu, Xufeng Yang, Mingchen Li, Qingyuan Gong, Xuechao Wang, Xinlei He
-    conference_short: arXiv 2025
-    conference: arXiv preprint, 2025.
-    pdf: https://arxiv.org/abs/2512.06933
 
   - title: "ZPD-SCA: Unveiling the Blind Spots of LLMs in Assessing Students' Cognitive Abilities"
     authors: Wenhan Dong, Zhen Sun, Yuemeng Zhao, Zifan Peng, Jun Wu, <strong>Jingyi Zheng</strong>, Yule Liu, Xinlei He, Yu Wang, Ruiming Wang, Xinyi Huang, Lei Mo
